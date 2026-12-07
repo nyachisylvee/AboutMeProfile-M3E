@@ -1,13 +1,13 @@
 # Profile based on Material 3 Expressive
 *Effects:*
 
-* ** Motion Blur**
+* **Motion Blur**
 
-* ** Draggable Widgets**
+* **Draggable Widgets**
 
-* ** Spring-based Graphs**
+* **Spring-based Graphs**
 
-* ** Really** *bouncy.*
+* **Really** *bouncy.*
 
 
 *Notes:*
