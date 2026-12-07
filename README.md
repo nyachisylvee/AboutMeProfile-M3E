@@ -1,6 +1,6 @@
 # Profile based on Material 3 Expressive
 
-//[Banner](M3E_Example.gif)
+![Banner](M3E_Example.gif)
 
 *Effects:*
 
