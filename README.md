@@ -10,9 +10,8 @@
 * **Really** *bouncy.*
 * *and more..*
 
-*Notes:*
-
-**Vibe-coded. Just for experiments :3**
+>[!WARNING]
+>**Vibe-coded. Just for experiments :3**
 
 ## Credits & Notices
 
@@ -49,3 +48,6 @@
 >Added Motion Blur toggle and intensity slider, Gyroscope parallax toggle, 3 options for light and dark also auto which based on the device preference, Dynamic colors with HUE and Vibrance sliders but also auto (based on profile picture), Every changes is saved on local browser but edit the codes manually for public changes.
 >Added 35 shape outlines and fixed a few shapes.
 >Fixed the button animations bug while holding them at the same time and the widget is lifted.
+
+> [!IMPORTANT]
+> Elements misbehaves as it comes to **Cursor**. **Digital-pen and Touch-screen** are mostly fine.
