@@ -50,4 +50,4 @@
 >Fixed the button animations bug while holding them at the same time and the widget is lifted.
 
 > [!IMPORTANT]
-> Elements misbehaves as it comes to **Cursor**. **Digital-pen and Touch-screen** are mostly fine.
+> Elements may misbehave as it comes to **Cursor**. **Touch-screen** are mostly fine.
